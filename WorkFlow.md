@@ -1,0 +1,1 @@
+# WorkFlow type pour GitHub
